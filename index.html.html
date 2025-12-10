@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Merry Christmas — Mobile</title>
+  <!-- Fancy font -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#071428;
+      --accent:#ffcc00;
+      --white:#fff;
+      --mobile-width:420px;
+    }
+    html,body{height:100%;margin:0;font-family:Montserrat,system-ui;-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial}
+    body{
+      background:#071428;color:var(--white);
+      display:flex;align-items:center;justify-content:center;padding:18px;
+    }
+    .card{width:100%;max-width:var(--mobile-width);background:rgba(255,255,255,0.05);
+      border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,0.5);padding:18px;position:relative;
+    }
+    h1{font-family:'Great Vibes',cursive;color:var(--accent);font-size:34px;text-align:center;margin:0 0 10px;}
+
+    .scene{position:relative;width:100%;height:380px;overflow:hidden;border-radius:14px;background:rgba(255,255,255,0.03);}
+
+    .center-img{
+      position:absolute;
+      left:50%;top:50%;transform:translate(-50%,-50%);
+      width:200px;height:auto;
+    }
+
+    .flying-sleigh{
+      position:absolute;
+      width:80px;height:auto;
+      animation: flyAround 12s linear infinite;
+    }
+
+    @keyframes flyAround{
+      0%{top:0%;left:0%;}
+      25%{top:0%;left:80%;}
+      50%{top:70%;left:80%;}
+      75%{top:70%;left:0%;}
+      100%{top:0%;left:0%;}
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="main">
+    <header>
+      <h1>Merry Christmas</h1>
+      <p class="subtitle">Wishing you joy, warmth and a little magic ,FROM THE MORGANS✨</p>
+    </header>
+
+    <div class="scene" id="scene" tabindex="0" aria-label="Animated Santa sleigh flying around your image">
+      <!-- Your image in the center -->
+      <img src="fam.JPG" alt="Center Image" class="center-img" />
+<!-- CHRISTMAS TREE SVG -->
+<svg width="120" height="160" viewBox="0 0 120 160">
+  <!-- Tree layers -->
+  <polygon points="60,10 20,70 100,70" fill="#0b6623" />
+  <polygon points="60,40 15,100 105,100" fill="#0a5c20" />
+  <polygon points="60,75 10,135 110,135" fill="#085519" />
+
+  <!-- Tree trunk -->
+  <rect x="50" y="135" width="20" height="25" fill="#7a4b28" />
+
+  <!-- Decorations -->
+  <circle cx="60" cy="35" r="5" fill="#ff0000"/>
+  <circle cx="40" cy="80" r="5" fill="#ffd700"/>
+  <circle cx="80" cy="85" r="5" fill="#00b7ff"/>
+  <circle cx="50" cy="115" r="5" fill="#ff66ff"/>
+  <circle cx="70" cy="120" r="5" fill="#ffdd00"/>
+
+  <!-- Star -->
+  <polygon points="60,0 65,15 80,15 68,25 72,40 60,32 48,40 52,25 40,15 55,15"
+           fill="#ffd700" />
+</svg>
+      <!-- Sleigh moving around the whole screen -->
+      <!-- Animated sleigh SVG -->
+      <!-- Animated sleigh + reindeer SVG -->
+      <svg class="flying-sleigh" viewBox="0 0 260 100">
+
+
+        <!-- REINDEER GROUP -->
+        <g transform="translate(0,10) scale(0.9)">
+          <!-- Reindeer 1 -->
+          <g>
+            <ellipse cx="30" cy="40" rx="18" ry="10" fill="#8b5a2b"/> <!-- body -->
+            <circle cx="18" cy="35" r="7" fill="#8b5a2b"/> <!-- head -->
+            <circle cx="20" cy="33" r="2" fill="#000"/> <!-- eye -->
+            <line x1="13" y1="28" x2="8" y2="20" stroke="#8b5a2b" stroke-width="3"/> <!-- antler left -->
+            <line x1="23" y1="28" x2="28" y2="20" stroke="#8b5a2b" stroke-width="3"/> <!-- antler right -->
+            <line x1="40" y1="48" x2="46" y2="58" stroke="#8b5a2b" stroke-width="4"/> <!-- leg -->
+            <line x1="32" y1="48" x2="26" y2="58" stroke="#8b5a2b" stroke-width="4"/> <!-- leg -->
+          </g>
+
+          <!-- Reindeer 2 -->
+          <g transform="translate(50,0)">
+            <ellipse cx="30" cy="40" rx="18" ry="10" fill="#8b5a2b"/>
+            <circle cx="18" cy="35" r="7" fill="#8b5a2b"/>
+            <circle cx="20" cy="33" r="2" fill="#000"/>
+            <line x1="13" y1="28" x2="8" y2="20" stroke="#8b5a2b" stroke-width="3"/>
+            <line x1="23" y1="28" x2="28" y2="20" stroke="#8b5a2b" stroke-width="3"/>
+            <line x1="40" y1="48" x2="46" y2="58" stroke="#8b5a2b" stroke-width="4"/>
+            <line x1="32" y1="48" x2="26" y2="58" stroke="#8b5a2b" stroke-width="4"/>
+          </g>
+        </g>
+ <!-- Reindeer 3 -->
+          <g transform="translate(50,0)">
+            <ellipse cx="30" cy="40" rx="18" ry="10" fill="#8b5a2b"/>
+            <circle cx="18" cy="35" r="7" fill="#8b5a2b"/>
+            <circle cx="20" cy="33" r="2" fill="#000"/>
+            <line x1="13" y1="28" x2="8" y2="20" stroke="#8b5a2b" stroke-width="3"/>
+            <line x1="23" y1="28" x2="28" y2="20" stroke="#8b5a2b" stroke-width="3"/>
+            <line x1="40" y1="48" x2="46" y2="58" stroke="#8b5a2b" stroke-width="4"/>
+            <line x1="32" y1="48" x2="26" y2="58" stroke="#8b5a2b" stroke-width="4"/>
+          </g>
+        </g>
+
+
+        <!-- Sleigh -->
+        <g transform="translate(120,10) scale(0.9)">
+          <path d="M10 40 h70 c10 0 20 10 18 20 l-5 15 c-2 6 -10 10 -20 10 h-63 z" fill="#b21f2d" stroke="#6d0d11" stroke-width="2"/>
+          <path d="M5 75 q40 15 105 0" stroke="#222" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <circle cx="70" cy="32" r="10" fill="#ffd166" stroke="#b06b00" stroke-width="2"/>
+          <circle cx="20" cy="30" r="3" fill="#fff">
+            <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+      </svg>
+    </div>
+
+
+    <div class="note">Tap the scene to make Santa fly — great on mobile.</div>
+  </div>
+
+  <script>
+    // Small interactive touch: when user taps the scene, make the sleigh speed up briefly.
+    const scene = document.getElementById('scene');
+    const sleighAnim = document.querySelector('animateMotion');
+
+    function speedUp(){
+      if(!sleighAnim) return;
+      // duplicate animation with faster duration for a short time
+      sleighAnim.setAttribute('dur','4s');
+      clearTimeout(scene._t);
+      scene._t = setTimeout(()=>{
+        sleighAnim.setAttribute('dur','10s');
+      }, 1400);
+    }
+
+    scene.addEventListener('pointerdown', speedUp);
+    scene.addEventListener('keydown', (e)=>{ if(e.key==='Enter' || e.key===' ') speedUp(); });
+  </script>
+</body>
+</html>
